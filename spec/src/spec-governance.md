@@ -1,5 +1,10 @@
 # Specification governance
 
+Existing dependency version updates and lockfile refreshes MAY omit canonical
+edits for every author on PRs and main. Complete before/after content determines
+the exemption; implementation, scripts, identities and dependency scope changes
+retain mapped requirements. All functional and audit gates remain required.
+
 Registry dependency maintenance raises the ws floor and replaces vulnerable
 cross-spawn tooling through a bounded override. The existing approved
 Changesets advisory exclusions remain separate and unchanged.
