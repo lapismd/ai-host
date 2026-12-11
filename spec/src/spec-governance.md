@@ -1,5 +1,9 @@
 # Specification governance
 
+Registry dependency maintenance raises the ws floor and replaces vulnerable
+cross-spawn tooling through a bounded override. The existing approved
+Changesets advisory exclusions remain separate and unchanged.
+
 Canonical requirements live under `spec/src`. Protected implementation changes
 MUST update the mapped chapter in the same Jujutsu change.
 
