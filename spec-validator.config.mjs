@@ -38,6 +38,7 @@ export default defineConfig(tableRequirements(), {
     }),
     book: true,
     specFirst: {
+      dependencyUpdates: true,
       mode: "mapped",
       canonicalPattern:
         "^spec/src/(?:cli|index|architecture|protocol|executor|file-tools|spec-governance)\\.md$",
@@ -95,7 +96,11 @@ export default defineConfig(tableRequirements(), {
   },
   check: {
     lanes: [
-      { name: "architecture", command: "node", args: ["scripts/check-architecture.mjs"] },
+      {
+        name: "architecture",
+        command: "node",
+        args: ["scripts/check-architecture.mjs"],
+      },
       { name: "tests", command: "pnpm", args: ["test"] },
     ],
     build: true,
