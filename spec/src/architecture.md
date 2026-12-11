@@ -1,5 +1,9 @@
 # Architecture
 
+Security maintenance requires the released patched ws runtime and cross-spawn
+development graph. Registry ranges, full audits, protocol tests and shim
+packaging remain required; no new advisory exception is introduced.
+
 CI audit recovery pins the patched transitive development/runtime packages required to clear the retained audit gate. The `@hono/node-server` override selects 2.1.6 or later to reject malformed reverse-proxy paths and retain socket error handling during asynchronous WebSocket upgrades. The Hono override selects 4.13.16 or later so the official MCP SDK cannot retain the mounted-path, wildcard-middleware, or split-style-tag vulnerabilities published on 2026-11-12. Package-owned functional checks and publication gates remain required; no audit advisory is suppressed.
 
 <!-- dependency-automation-policy -->
