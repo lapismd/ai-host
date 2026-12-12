@@ -1,5 +1,11 @@
 # @lapismd/ai-host
 
+## 0.3.1
+
+### Patch Changes
+
+- [#8](https://github.com/lapismd/ai-host/pull/8) [`72fb41b`](https://github.com/lapismd/ai-host/commit/72fb41bfbd6e48ef8e6c6c76520f77f668de03d2) Thanks [@stevejuma](https://github.com/stevejuma)! - Require the patched WebSocket runtime dependency for bounded automatic pong handling.
+
 ## 0.3.0
 
 ### Minor Changes
